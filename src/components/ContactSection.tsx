@@ -182,7 +182,7 @@ export function ContactSection() {
                 <div className="min-w-0">
                   <p className="text-xs text-slate-500 dark:text-slate-400">GitHub</p>
                   <p className="truncate text-sm font-semibold text-slate-900 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">
-                    github.com/25wh1a0527-boop
+                    github.com/sabasusamhitha-lang
                   </p>
                 </div>
               </div>

@@ -41,7 +41,7 @@ export const PROFILE = {
   location: 'Hyderabad, Telangana, India',
   email: 'sabasusamhitha@gmail.com',
   phone: '9000515237',
-  githubUrl: 'https://github.com/25wh1a0527-boop',
+  githubUrl: 'https://github.com/sabasusamhitha-lang',
   linkedinUrl: 'https://www.linkedin.com/in/laxmi-gnana-samhitha-sabasu-2a76103a4/',
   heroIntro:
     "I'm a Computer Science and Engineering undergraduate at BVRIT Hyderabad College of Engineering for Women. I'm interested in software development, web technologies, and problem-solving. I enjoy learning new technologies and building practical projects that help solve real-world problems.",
